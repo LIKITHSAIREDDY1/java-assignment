@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run all assignments",
+      "request": "launch",
+      "mainClass": "assignment.Main",
+      "cwd": "${workspaceFolder}",
+      "classPaths": ["${workspaceFolder}/build/classes"],
+      "preLaunchTask": "Build Java assignments"
+    }
+  ]
+}
